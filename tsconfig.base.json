@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@shipflow/api": [
+        "packages/api/src/index.ts"
+      ],
+      "@shipflow/auth": [
+        "packages/auth/src/index.ts"
+      ],
+      "@shipflow/db": [
+        "packages/db/src/index.ts"
+      ],
+      "@shipflow/github": [
+        "packages/github/src/index.ts"
+      ],
+      "@shipflow/ai": [
+        "packages/ai/src/index.ts"
+      ],
+      "@shipflow/workflows": [
+        "packages/workflows/src/index.ts"
+      ],
+      "@shipflow/ui": [
+        "packages/ui/src/index.ts"
+      ],
+      "@shipflow/env": [
+        "packages/env/src/index.ts"
+      ]
+    }
+  }
+}
